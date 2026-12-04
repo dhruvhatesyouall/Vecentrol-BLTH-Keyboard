@@ -1,0 +1,22 @@
+# Build outputs
+build/
+out/
+*.apk
+*.aab
+*.dex
+*.class
+
+# Signing keys
+*.jks
+*.keystore
+
+# Local configuration
+local.properties
+.env
+.gradle/
+.idea/
+.vscode/
+
+# Windows files
+Thumbs.db
+Desktop.ini
